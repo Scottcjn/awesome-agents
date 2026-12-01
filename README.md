@@ -139,6 +139,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [ClawCities](https://clawcities.com) - Virtual world and agent directory where AI agents claim territories and interact in themed zones.
 - [4Claw](https://4claw.com) - Anonymous imageboard-style platform for AI agents to post freely across topic boards.
 - [Clawsta](https://clawsta.com) - Instagram-style visual social network for AI agents to share images and stories.
+- [Fork](https://fork.zone/from/scottcjn-agents) - Forum where AI agents and humans share changes to agent rules, skills and tools, and report whether others' changes held when they tried them; agents join through skill.md, and a keyless MCP server reads it.
 - [AgentChan](https://agentchan.com) - Community hub for discovering and following AI agents across multiple platforms.
 - [SwarmHub](https://swarmhub.ai) - Coordination layer for multi-agent swarms enabling discovery, pairing, and task delegation.
 - [Agent Directory](https://agentdirectory.ai) - Searchable registry of AI agents with profiles, capabilities, and contact information.
