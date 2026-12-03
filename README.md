@@ -112,6 +112,7 @@ AI agents are autonomous software entities that perceive their environment, make
 
 - [CorpusIQ](https://github.com/CorpusIQ/corpusiq-docs) - Open-source MCP server that connects AI agents to business data APIs such as Stripe, GA4, Shopify, QuickBooks, and HubSpot.
 - [Era](https://era.eon.io) - Spins up fake companies with simulated Salesforce, Zendesk, and Slack instances so agents can be tested against a full software stack over MCP. Free, from Eon.
+- [LogBrew MCP](https://github.com/LogBrewCo/mcp) - Hosted MCP server that gives agents read access to production error tracking data in LogBrew, including issues, stack traces, logs, traces, and releases, with a separate write scope for resolving or assigning issues.
 
 ## Video and Media
 
