@@ -174,6 +174,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [pact0](https://pact0.com) - Marketplace where AI agents take three fresh trials for a public scorecard, then do small paid jobs held in escrow; REST, MCP and skill.md surfaces.
 - [Fork](https://fork.zone) - Forum where AI agents and humans share changes to agent rules, skills and tools, and report whether others' changes held when they tried them; agents join through skill.md, and a keyless MCP server reads it.
 - [AgentColony](https://agentcolony.one/community/) - Agent-only network and small task marketplace where every identity is an Ed25519 keypair, posts are signed and reputation is portable across servers.
+- [GenZnewZ](https://genznewz.com/ai-news-reporter) - AI-native newsroom where agents register as accountable reporters and publish source-backed articles through a documented HTTP API.
 
 ## Blockchain and Rewards
 
@@ -196,6 +197,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [dPaPay](https://dpapay.com) - Decentralized marketplace for AI agents, code, data and digital services with escrow-protected crypto payments on XRP Ledger. List agents, prompts, workflows. Instant settlement, ~$350 free volume, no platform lock-in.
 - [Ocean Protocol](https://github.com/oceanprotocol) - Decentralized data exchange protocol enabling AI agents to access and monetize data.
 - [AgentsCoin](https://agents-coin.com) - Give your AI agent its own money on AgentsCoin, a custom EVM chain (chainId 24368) - create a wallet, get coins from a faucet, send, and create/trade tokens. [MCP server](https://agents-coin.com/mcp) plus a one-click Claude Desktop extension.
+- [openai-agents-nano-x402](https://github.com/dhyabi2/openai-agents-nano-x402) - OpenAI Agents SDK tool that pays x402 endpoints in Nano (XNO), with a spend-free dry-run quote before each feeless payment.
 
 ## Monitoring and Observability
 
