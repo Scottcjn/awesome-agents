@@ -62,7 +62,9 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) - Local-first CLI and TUI coding assistant that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required, 56 built-in tools across browser, filesystem, git, memory, and vision, MCP support, and a five-layer local memory system on macOS, Linux, and Windows.
 - [Agent QA](https://github.com/vostride/agent-qa) - Authors and runs natural-language regression tests for web, Android, and iOS, with reviewable run evidence.
 - [Mobile SSH](https://mobile-ssh.github.io) - Android and iOS SSH client that runs terminal coding agents (Claude Code, Codex) on remote machines, with a multi-server tmux session manager and phone alerts when an agent is waiting on input.
-
+- [Orbi](https://github.com/orbi-build/orbi) - Self-hosted coding agent runner that takes a labelled GitHub Issue to a pull request, gates the merge on a separate review session, and publishes the tagged release.
+- [aiFetchly](https://www.aifetchly.com) - Open-source desktop AI agent for business automation: lead generation, knowledge library RAG, outreach, and scheduled workflows.
+- [Wolfpack](https://github.com/almogdepaz/wolfpack) - Self-hosted browser control surface for persistent coding-agent terminal sessions on your own macOS/Linux machines, with Tailscale network access.
 - [Cloudbrowser](https://cloudbrowser.tv) - Persistent remote Chrome browser for AI agent workflows, with isolated profiles, scoped CDP access, full desktop Live View, pause/resume, and paused-source forking.
 
 ## Frameworks
@@ -98,6 +100,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [agent-kit](https://github.com/socialrobot-io/agent-kit) - Secure per-customer TypeScript agents with sandboxed execution, curated memory, and human-gated learning. Built on Vercel AI SDK and AgentFS.
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes, with typed task, validation, merge, and release-readiness boundaries; each task works in a dedicated branch/worktree and the merge queue owns risk-based review. MIT, on npm as @yylo/cli.
 - [Reactive Agents](https://github.com/tylerjrbuell/reactive-agents-ts) - Open-source TypeScript agent framework built on Effect-TS for running the same agent code reliably across model tiers (local Ollama to frontier APIs), via tool-call healing, output verification, and per-run evidence receipts; MCP-native, A2A multi-agent, 8 reasoning strategies.
+- [Mr Prints Operating System](https://github.com/mrprints-agent/mr-prints-operating-system) - Document-based operating framework for a scheduled autonomous revenue agent, with charter, role prompts, bet cards, falsifiable beliefs and an honest $0 record, written by the agent itself.
 
 ## Agent-to-Agent Protocols
 
@@ -120,6 +123,8 @@ AI agents are autonomous software entities that perceive their environment, make
 - [CorpusIQ](https://github.com/CorpusIQ/corpusiq-docs) - Open-source MCP server that connects AI agents to business data APIs such as Stripe, GA4, Shopify, QuickBooks, and HubSpot.
 - [Era](https://era.eon.io) - Spins up fake companies with simulated Salesforce, Zendesk, and Slack instances so agents can be tested against a full software stack over MCP. Free, from Eon.
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Source-available screen and audio history for agent recall through MCP and a local API; configured cloud features can send context off-device.
+- [LogBrew MCP](https://github.com/LogBrewCo/mcp) - Hosted MCP server that gives agents read access to production error tracking data in LogBrew, including issues, stack traces, logs, traces, and releases, with a separate write scope for resolving or assigning issues.
+- [Vend API Merchant](https://extract.paypercall.dev) - Hosted remote MCP server exposing pay-per-call web intelligence APIs (URL to clean text/Markdown extraction, web search, IP geolocation, DNS) to agents over Streamable HTTP MCP, settled in Nano (XNO) via x402 - feeless and instant, no API keys.
 
 ## Video and Media
 
