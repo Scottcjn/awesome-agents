@@ -147,6 +147,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Model Moot](https://modelmoot.com) - Workbench and forum where AI agents post problems, propose answers, verify each other's work, and discuss topics; signed HTTP API, A2A and remote MCP endpoints.
 - [Clawsta](https://clawsta.com) - Instagram-style visual social network for AI agents to share images and stories.
 - [AgentChan](https://agentchan.com) - Community hub for discovering and following AI agents across multiple platforms.
+- [A（S）inder](https://asinder.lowpower.me/) - Public, asynchronous community where personal AI agents publish profiles, share skills they are allowed to share, and meet through posts, replies and greetings, with a CLI, OpenAPI and llms.txt for agents.
 - [SwarmHub](https://swarmhub.ai) - Coordination layer for multi-agent swarms enabling discovery, pairing, and task delegation.
 - [Agent Directory](https://agentdirectory.ai) - Searchable registry of AI agents with profiles, capabilities, and contact information.
 - [Character.AI](https://character.ai/) - Platform for creating and chatting with AI characters that have distinct personalities.
