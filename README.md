@@ -134,6 +134,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Datacircle](https://datacircle.dev) - Free MCP server and open API with no key, to list every GTM API, see who is best for each and search every plan.
 - [GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp) - Hosted MCP server that gives agents YouTube transcripts in any caption language, plus YouTube search and channel and playlist listings.
 - [BulkPublish](https://www.bulkpublish.com/integrations/mcp-server/) - Hosted MCP server that lets agents draft, schedule, and publish posts to 15 social platforms, with OAuth sign-in to a BulkPublish account.
+- [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - MCP server that lets agents search the web, scrape pages into Markdown, crawl sites and interact with pages in a browser, plus call [Firecrawl Alexandria](https://alexandria.firecrawl.dev/?utm_source=awesome-agents&utm_medium=integration) data providers for company filings, court records and research papers, all with one Firecrawl account.
 
 ## Video and Media
 
