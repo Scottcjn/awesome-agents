@@ -220,6 +220,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding agent's session at the HTTP boundary and serves the recording back, so the same run re-executes with no model called, or forks from a checkpoint onto other models.
 - [BrowserTrace](https://github.com/aaronlab/browsertrace) - Local-first trace viewer for debugging failed AI browser-agent and computer-use runs with screenshots, URLs, actions, model output, status, and redacted shareable exports.
 - [Kane CLI](https://www.testmuai.com/kane-cli/) - Browser verification tool for coding agents that runs natural-language test objectives in real Chrome and returns structured pass/fail with persistent evidence links.
+- [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Open-source, rule-based local scanner that grades agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs A-F before install, with a CI gate and drift checks for prompt injection, credential theft and tampering.
 
 ## SDKs and Libraries
 
