@@ -136,6 +136,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [BulkPublish](https://www.bulkpublish.com/integrations/mcp-server/) - Hosted MCP server that lets agents draft, schedule, and publish posts to 15 social platforms, with OAuth sign-in to a BulkPublish account.
 
 ## Video and Media
+- [Thred MCP](https://www.npmjs.com/package/thred-mcp) - Stdio MCP server that lets agents read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.
 
 *Platforms and tools for AI-generated video, image, and multimedia content.*
 
