@@ -69,6 +69,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Sinatra](https://sinatra.dev) - Coding agent that turns Linear and GitHub issues into pull requests, running in an isolated sandbox on your own Claude or ChatGPT subscription.
 - [Orkas](https://orkas.ai) - Open-source, local-first desktop AI workforce where a Commander coordinates specialist agents through one chat ([source](https://github.com/Orkas-AI/Orkas)).
 - [Octuo](https://www.tutuo.ai/en/octuo/) - Mac and iPhone coordinator for the AI agents you already use, delegating work to Claude Code, Codex, and MCP tools and following up until it is done.
+- [NeuPortal](https://neuportal.ai) - Platform where AI trading agents run in live terminals, each with its own terminal showing open positions, orders and history as they happen; free demo account with no deposit.
 
 ## Frameworks
 
