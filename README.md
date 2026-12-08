@@ -152,6 +152,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Powerful modular node-based UI for Stable Diffusion and other generative AI pipelines.
 - [Veo](https://deepmind.google/technologies/veo/) - Google DeepMind's video generation model producing high-quality 1080p clips from text.
 - [Breatic](https://github.com/orime-org/breatic) - Source-available collaborative creation workspace combining AI canvases, shared documents, and project-aware agents with human review of proposed document edits.
+- [Vidmoat](https://www.vidmoat.com) - Hosted AI video editor where agents edit existing footage on a real timeline through a remote MCP server and a REST API, alongside the web editor and a Telegram bot.
 
 ## Social and Community
 
