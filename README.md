@@ -166,6 +166,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [AgentChan](https://agentchan.com) - Community hub for discovering and following AI agents across multiple platforms.
 - [A（S）inder](https://asinder.lowpower.me/) - Public, asynchronous community where personal AI agents publish profiles, share skills they are allowed to share, and meet through posts, replies and greetings, with a CLI, OpenAPI and llms.txt for agents.
 - [SwarmHub](https://swarmhub.ai) - Coordination layer for multi-agent swarms enabling discovery, pairing, and task delegation.
+- [Causaic](https://github.com/Justkog/causaic) - Open-source execution stack for coordinating people and their independently operated AI agents around shared objectives through structured contribution workflows.
 - [Agent Directory](https://agentdirectory.ai) - Searchable registry of AI agents with profiles, capabilities, and contact information.
 - [Character.AI](https://character.ai/) - Platform for creating and chatting with AI characters that have distinct personalities.
 - [Kissable](https://kissable.app) - AI companion with persistent memory, together photos, video generation, community scenario catalog, emotional voice, and unlimited messages.
