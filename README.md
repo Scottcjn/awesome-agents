@@ -69,6 +69,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Sinatra](https://sinatra.dev) - Coding agent that turns Linear and GitHub issues into pull requests, running in an isolated sandbox on your own Claude or ChatGPT subscription.
 - [Orkas](https://orkas.ai) - Open-source, local-first desktop AI workforce where a Commander coordinates specialist agents through one chat ([source](https://github.com/Orkas-AI/Orkas)).
 - [Octuo](https://www.tutuo.ai/en/octuo/) - Mac and iPhone coordinator for the AI agents you already use, delegating work to Claude Code, Codex, and MCP tools and following up until it is done.
+- [ProPR](https://github.com/integry/propr) - Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, running Claude Code, Codex, OpenCode, and Mistral Vibe in parallel with a Docker container and Git worktree per task.
 
 ## Frameworks
 
