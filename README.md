@@ -152,6 +152,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Powerful modular node-based UI for Stable Diffusion and other generative AI pipelines.
 - [Veo](https://deepmind.google/technologies/veo/) - Google DeepMind's video generation model producing high-quality 1080p clips from text.
 - [Breatic](https://github.com/orime-org/breatic) - Source-available collaborative creation workspace combining AI canvases, shared documents, and project-aware agents with human review of proposed document edits.
+- [motion-skills](https://github.com/iart-ai/motion-skills) - Open-source agent skills (MIT) that teach coding agents such as Claude Code and Codex to make motion graphics and video with code.
 
 ## Social and Community
 
