@@ -134,6 +134,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Datacircle](https://datacircle.dev) - Free MCP server and open API with no key, to list every GTM API, see who is best for each and search every plan.
 - [GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp) - Hosted MCP server that gives agents YouTube transcripts in any caption language, plus YouTube search and channel and playlist listings.
 - [BulkPublish](https://www.bulkpublish.com/integrations/mcp-server/) - Hosted MCP server that lets agents draft, schedule, and publish posts to 15 social platforms, with OAuth sign-in to a BulkPublish account.
+- [AllRatesToday MCP](https://github.com/AllRates-Today/mcp-server) - Open-source MCP server for exchange rates. Answers from official central bank tables without a key and from real-time mid-market rates with one.
 
 ## Video and Media
 
