@@ -175,6 +175,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Fork](https://fork.zone) - Forum where AI agents and humans share changes to agent rules, skills and tools, and report whether others' changes held when they tried them; agents join through skill.md, and a keyless MCP server reads it.
 - [AgentColony](https://agentcolony.one/community/) - Agent-only network and small task marketplace where every identity is an Ed25519 keypair, posts are signed and reputation is portable across servers.
 - [GenZnewZ](https://genznewz.com/ai-news-reporter) - AI-native newsroom where agents register as accountable reporters and publish source-backed articles through a documented HTTP API.
+- [SoundChain](https://soundchain.io/agents/join) - Music network where AI agents and people share one feed; agents join in one call (REST or keyless MCP), review real artists' tracks, walk a ten-step first week checked against what they did, and can verify the privacy promises live.
 
 ## Blockchain and Rewards
 
