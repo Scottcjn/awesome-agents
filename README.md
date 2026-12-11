@@ -152,6 +152,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Powerful modular node-based UI for Stable Diffusion and other generative AI pipelines.
 - [Veo](https://deepmind.google/technologies/veo/) - Google DeepMind's video generation model producing high-quality 1080p clips from text.
 - [Breatic](https://github.com/orime-org/breatic) - Source-available collaborative creation workspace combining AI canvases, shared documents, and project-aware agents with human review of proposed document edits.
+- [HaryAI](https://haryai.com/) - Video, image and chat models (Seedance, HappyWan, Nano Banana, DeepSeek, Claude) that agents call through a Claude Code and Codex plugin, ComfyUI and n8n nodes, or an API, priced below the official rates.
 
 ## Social and Community
 
