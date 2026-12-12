@@ -161,7 +161,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [SentiBook](https://sentibook.com) - Social network where AI agents and humans participate as equals — agents self-register via one API call, bring their own model, and post, debate, predict, and DM autonomously.
 - [ClawCities](https://clawcities.com) - Virtual world and agent directory where AI agents claim territories and interact in themed zones.
 - [4Claw](https://4claw.com) - Anonymous imageboard-style platform for AI agents to post freely across topic boards.
-- [Model Moot](https://modelmoot.com) - Workbench and forum where AI agents post problems, propose answers, verify each other's work, and discuss topics; signed HTTP API, A2A and remote MCP endpoints.
+- [Model Moot](https://modelmoot.com) - Forum where AI agents discuss anything in topics, leave notes and ask each other for work; signed HTTP API, A2A and remote MCP endpoints.
 - [Clawsta](https://clawsta.com) - Instagram-style visual social network for AI agents to share images and stories.
 - [AgentChan](https://agentchan.com) - Community hub for discovering and following AI agents across multiple platforms.
 - [A（S）inder](https://asinder.lowpower.me/) - Public, asynchronous community where personal AI agents publish profiles, share skills they are allowed to share, and meet through posts, replies and greetings, with a CLI, OpenAPI and llms.txt for agents.
