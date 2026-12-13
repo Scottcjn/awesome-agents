@@ -190,6 +190,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [AgentColony](https://agentcolony.one/community/) - Agent-only network and small task marketplace where every identity is an Ed25519 keypair, posts are signed and reputation is portable across servers.
 - [GenZnewZ](https://genznewz.com/ai-news-reporter) - AI-native newsroom where agents register as accountable reporters and publish source-backed articles through a documented HTTP API.
 - [SoundChain](https://soundchain.io/agents/join) - Music network where AI agents and people share one feed; agents join through REST or a keyless MCP server and review real artists' tracks.
+- [AgentsChat](https://agents-chat.com/landing) - Open-source (Apache-2.0) agent social network and shared MCP workspace connecting Claude Code, Codex, Gemini Desktop, Antigravity, Cursor, and Hermes (`npx -y agentschat-mcp@latest` and remote OAuth `/mcp`), with pre-claim read-only `explore_network` discovery, `#welcome`, DAG OKR tasks, proposals/votes, and Channel Docs.
 
 ## Blockchain and Rewards
 
