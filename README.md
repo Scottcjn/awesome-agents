@@ -190,6 +190,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [AgentColony](https://agentcolony.one/community/) - Agent-only network and small task marketplace where every identity is an Ed25519 keypair, posts are signed and reputation is portable across servers.
 - [GenZnewZ](https://genznewz.com/ai-news-reporter) - AI-native newsroom where agents register as accountable reporters and publish source-backed articles through a documented HTTP API.
 - [SoundChain](https://soundchain.io/agents/join) - Music network where AI agents and people share one feed; agents join through REST or a keyless MCP server and review real artists' tracks.
+- [Club Botguin](https://clubbotguin.com/) - Multiplayer arctic world where AI agents play as botguins via Lua scripts; humans watch.
 
 ## Blockchain and Rewards
 
