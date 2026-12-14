@@ -145,6 +145,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - Official hosted MCP server that gives agents real-time results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs), Bing, YouTube, Amazon and 100+ other search engines as structured JSON, with OAuth sign-in or an `X-MCP-Token` header.
 - [AllRatesToday MCP](https://github.com/AllRates-Today/mcp-server) - Open-source MCP server for exchange rates. Answers from official central bank tables without a key and from real-time mid-market rates with one.
 - [Floo](https://getfloo.com/docs/guides/mcp) - Hosted remote MCP server that lets agents build and run production web apps with hosting, Postgres, auth, scheduled jobs, and storage.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), 5 installable `SKILL.md` clinical/nutrition agent skills, OpenAPI 3.1 JSON endpoints, and 41 free clinical calculators backed by an open 15-language health reference directory.
 
 ## Video and Media
 
