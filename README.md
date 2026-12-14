@@ -147,6 +147,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Floo](https://getfloo.com/docs/guides/mcp) - Hosted remote MCP server that lets agents build and run production web apps with hosting, Postgres, auth, scheduled jobs, and storage.
 
 ## Video and Media
+- [QuorumProof](https://quorumproof.com/docs/) - Free read-only hosted Streamable HTTP MCP server (`https://quorumproof.com/mcp`, Official MCP Registry `com.quorumproof/quorumproof-mcp`, no auth required) providing zero-LLM deterministic verification tools for live domain DNS/DMARC/SPF/CAA/DNSSEC audits, C# vs SQL Server banker's rounding checks, and AWS RDS/SQL Extended Support calculators.
 
 *Platforms and tools for AI-generated video, image, and multimedia content.*
 
