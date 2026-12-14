@@ -166,6 +166,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Imagera](https://imagera.ai) - Studio that runs many AI image and video models side by side; agents can call it through a remote MCP server (OAuth). Paid.
 - [Vidmoat](https://www.vidmoat.com) - Hosted AI video editor where agents edit existing footage on a real timeline through a remote MCP server and a REST API, alongside the web editor and a Telegram bot.
 - [motion-skills](https://github.com/iart-ai/motion-skills) - Open-source agent skills (MIT) that teach coding agents such as Claude Code and Codex to make motion graphics and video with code.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server that gives a team's coding agents shared memory linked to code, a code index, document search, decision records and run history.
 
 ## Social and Community
 
