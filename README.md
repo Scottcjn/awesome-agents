@@ -73,6 +73,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [ProPR](https://github.com/integry/propr) - Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, running Claude Code, Codex, OpenCode, and Mistral Vibe in parallel with a Docker container and Git worktree per task.
 - [Super Agent](https://super-agent.team/) - Always-on agent that routes requests from web, phone, WeChat or Telegram to Claude Code or Codex workers on your own computers, reports back, and asks only for approvals.
 - [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Open-source, self-hostable workspace where AI agents run business operations over shared data tables, files, and knowledge, with Temporal-backed workflows, MCP integrations, and human approval of proposed changes.
+- [kwant](https://github.com/alexsergivan/kwant) - Open-source, self-hosted team of AI bots in one Rust binary, with @mention handoffs, scheduled routines and approval for risky steps.
 
 ## Frameworks
 
