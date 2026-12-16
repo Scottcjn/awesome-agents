@@ -148,6 +148,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Floo](https://getfloo.com/docs/guides/mcp) - Hosted remote MCP server that lets agents build and run production web apps with hosting, Postgres, auth, scheduled jobs, and storage.
 
 ## Video and Media
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Zero-API-key hosted Streamable HTTP MCP server (`https://mcpmails.com/mcp/physical`, 19 tools), zero-dependency stdio CLI, and MIT Agent Skill for sending real physical USPS letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), photo postcards ($1.99), self-mailers, and EDDM drops via Stripe Checkout or HTTP x402 Base USDC.
 
 *Platforms and tools for AI-generated video, image, and multimedia content.*
 
