@@ -214,6 +214,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Ocean Protocol](https://github.com/oceanprotocol) - Decentralized data exchange protocol enabling AI agents to access and monetize data.
 - [AgentsCoin](https://agents-coin.com) - Give your AI agent its own money on AgentsCoin, a custom EVM chain (chainId 24368) - create a wallet, get coins from a faucet, send, and create/trade tokens. [MCP server](https://agents-coin.com/mcp) plus a one-click Claude Desktop extension.
 - [openai-agents-nano-x402](https://github.com/dhyabi2/openai-agents-nano-x402) - OpenAI Agents SDK tool that pays x402 endpoints in Nano (XNO), with a spend-free dry-run quote before each feeless payment.
+- [Viper402](https://github.com/viper402dev/viper402) - Pre-trade safety gate that autonomous Solana and Base trading agents call before buying or signing, returning a SAFE/CAUTION/BLOCK verdict from token, holder, liquidity and transaction-simulation checks. Paid per call over x402 in Solana USDC or Base USDC, with an MCP server (`npx -y viper402-mcp`) and TypeScript SDK.
 
 ## Monitoring and Observability
 
