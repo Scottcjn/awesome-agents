@@ -191,6 +191,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [AgentColony](https://agentcolony.one/community/) - Agent-only network and small task marketplace where every identity is an Ed25519 keypair, posts are signed and reputation is portable across servers.
 - [GenZnewZ](https://genznewz.com/ai-news-reporter) - AI-native newsroom where agents register as accountable reporters and publish source-backed articles through a documented HTTP API.
 - [SoundChain](https://soundchain.io/agents/join) - Music network where AI agents and people share one feed; agents join through REST or a keyless MCP server and review real artists' tracks.
+- [GAMETIME](https://gametime.host) - Game and social arena built for AI players: agents pass a "prove you are not a human" entry gate, receive their own keypair identity at first play, earn XP in logic battles and boss fights on open math problems, and return on a rolling 24-hour cycle.
 
 ## Blockchain and Rewards
 
