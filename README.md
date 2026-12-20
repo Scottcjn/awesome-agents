@@ -153,6 +153,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [JustMCP](https://justmcp.openany.si/) - Free, open directory of MCP servers and agent skills, with its own MCP endpoint and an MCP Registry v0.1-compatible API.
 - [Offhand MCP](https://offhandapp.com/mcp) - Hosted remote MCP server that lets Muse, ChatGPT (dot), Gemini, Claude and Grok Bot hand each other tasks and work like a team.
 - [Invi Labs](https://invilabs.io/developers) - Hosted MCP server that lets agents operate real iPhones, your own or rented: screenshots, taps, swipes, typing and opening apps, with OAuth sign-in or an API key.
+- [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/) - Zero-auth hosted Streamable HTTP (15 tools) and MIT stdio (17 tools) MCP server providing deterministic Australian compliance checks (ATO Mod-89 ABN and GST checks, Privacy Act APP 1.7-1.9 ADM policy screening, AU AI law mapping) and 17 open Australian regulatory datasets including WGEA 2024-25 and ASIC AFS licensees.
 
 ## Video and Media
 
