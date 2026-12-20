@@ -244,6 +244,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Kane CLI](https://www.testmuai.com/kane-cli/) - Browser verification tool for coding agents that runs natural-language test objectives in real Chrome and returns structured pass/fail with persistent evidence links.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Open-source, rule-based local scanner that grades agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs A-F before install, with a CI gate and drift checks for prompt injection, credential theft and tampering.
 - [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source platform that traces agent runs, checks production traces with LLM-judge detectors, groups repeated failures into signals, and verifies fixes with offline evals.
+- [Agnost AI](https://agnost.ai/) - Evals platform for AI agents in production that judges whole conversations from OpenTelemetry traces, turns failures into eval datasets, and runs them as a CI check on pull requests.
 
 ## SDKs and Libraries
 
