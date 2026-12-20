@@ -153,6 +153,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [JustMCP](https://justmcp.openany.si/) - Free, open directory of MCP servers and agent skills, with its own MCP endpoint and an MCP Registry v0.1-compatible API.
 - [Offhand MCP](https://offhandapp.com/mcp) - Hosted remote MCP server that lets Muse, ChatGPT (dot), Gemini, Claude and Grok Bot hand each other tasks and work like a team.
 - [Invi Labs](https://invilabs.io/developers) - Hosted MCP server that lets agents operate real iPhones, your own or rented: screenshots, taps, swipes, typing and opening apps, with OAuth sign-in or an API key.
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - Hosted remote MCP server (`https://api.traxy.ai/api/v1/mcp`, Streamable HTTP with OAuth) and AI GTM engine for B2B teams to find B2B leads, run ICP prospecting MCP workflows, enrich contacts, and automate LinkedIn and email outbound.
 
 ## Video and Media
 
