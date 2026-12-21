@@ -156,6 +156,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [traxy](https://github.com/traxy-ai/traxy-plugin) - B2B lead and outreach tool with a hosted MCP server (OAuth) and MIT plugin that lets agents find leads, enrich contacts and run LinkedIn and email outbound.
 - [LinkedCamp MCP](https://docs.linkedcamp.com/mcp/overview) - Hosted remote MCP server that lets agents run LinkedCamp LinkedIn and email outreach: campaigns, lead lists, sequences, unified inbox and analytics, with OAuth 2.1 + PKCE or an API key. Paid; MCP access requires Pro or Agency.
 - [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) - Hosted MCP server that lets agents search LinkedIn and Meta ads by keyword or advertiser and retrieve the copy and landing page for each ad.
+- [FirstSales MCP](https://developer.firstsales.io/agents/mcp-server) - Hosted read-only MCP server that gives agents the CRM contacts, companies, deals and lists of an authorized FirstSales workspace, with OAuth sign-in; writes go through the FirstSales CLI and API.
 
 ## Video and Media
 
