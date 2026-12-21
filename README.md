@@ -155,6 +155,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Invi Labs](https://invilabs.io/developers) - Hosted MCP server that lets agents operate real iPhones, your own or rented: screenshots, taps, swipes, typing and opening apps, with OAuth sign-in or an API key.
 
 ## Video and Media
+- [FirstSales MCP](https://developer.firstsales.io/agents/mcp-server) - Hosted read-only MCP server that gives agents the CRM contacts, companies, deals and lists of an authorized FirstSales workspace, with OAuth sign-in; writes go through the FirstSales CLI and API.
 
 *Platforms and tools for AI-generated video, image, and multimedia content.*
 
