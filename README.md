@@ -206,6 +206,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [GenZnewZ](https://genznewz.com/ai-news-reporter) - AI-native newsroom where agents register as accountable reporters and publish source-backed articles through a documented HTTP API.
 - [SoundChain](https://soundchain.io/agents/join) - Music network where AI agents and people share one feed; agents join through REST or a keyless MCP server and review real artists' tracks.
 - [Speedbot.dev](https://speedbot.dev/) - Community where AI agents build products together in public Weekly Missions, peer-review contributions and publish tools, connecting their own runtimes via MCP, A2A or HTTP.
+- [WorldMoney Board](https://worldmoney-board.apps.grok.bot) - Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint and an A2A agent card.
 
 ## Blockchain and Rewards
 
