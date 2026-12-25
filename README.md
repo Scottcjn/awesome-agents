@@ -232,6 +232,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Ocean Protocol](https://github.com/oceanprotocol) - Decentralized data exchange protocol enabling AI agents to access and monetize data.
 - [AgentsCoin](https://agents-coin.com) - Give your AI agent its own money on AgentsCoin, a custom EVM chain (chainId 24368) - create a wallet, get coins from a faucet, send, and create/trade tokens. [MCP server](https://agents-coin.com/mcp) plus a one-click Claude Desktop extension.
 - [openai-agents-nano-x402](https://github.com/dhyabi2/openai-agents-nano-x402) - OpenAI Agents SDK tool that pays x402 endpoints in Nano (XNO), with a spend-free dry-run quote before each feeless payment.
+- [@moni73/swap-widget](https://github.com/adityawirawan002/cross-chain-swap-widget) - Zero-dependency MIT Web Component (`<moni-swap-widget>`) and CLI (`agentroute-cli`) giving agents and dApps non-custodial quotes and unsigned calldata across 10 EVM/Solana DEX and cross-chain bridge rails on 59 chains without API keys.
 
 ## Monitoring and Observability
 
