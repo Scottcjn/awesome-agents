@@ -160,6 +160,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [FirstSales MCP](https://developer.firstsales.io/agents/mcp-server) - Hosted read-only MCP server that gives agents the CRM contacts, companies, deals and lists of an authorized FirstSales workspace, with OAuth sign-in; writes go through the FirstSales CLI and API.
 - [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server that lets agents search and run 8,000+ calculators (finance, tax, health, math, dates), convert units across 67 categories and solve math step by step, returning the formula filled in with the inputs used; works without an account.
 - [Taskade MCP](https://github.com/taskade/mcp) - Official hosted MCP server that lets agents read and update projects and tasks, prompt AI agents and run automations in a Taskade workspace, with OAuth sign-in.
+- [Cublet](https://github.com/Undertone0809/Cublet) - Open-source (MIT) macOS disk space analyzer and local Rust MCP server for diagnosing APFS storage growth and performing authorized cleanup of rebuildable Xcode, Rust, Go, and package caches.
 
 ## Video and Media
 
