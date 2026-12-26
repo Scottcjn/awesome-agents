@@ -162,6 +162,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Taskade MCP](https://github.com/taskade/mcp) - Official hosted MCP server that lets agents read and update projects and tasks, prompt AI agents and run automations in a Taskade workspace, with OAuth sign-in.
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas MCP server that lets AI agents read selected cards, edit notes, and build or arrange visual mind maps and flowcharts.
 - [Cublet](https://github.com/Undertone0809/Cublet) - Open-source (MIT) macOS disk space analyzer and local Rust MCP server for diagnosing APFS storage growth and performing authorized cleanup of rebuildable Xcode, Rust, Go, and package caches.
+- [Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp) - Open-source MIT MCP server (Official MCP Registry v1.1.0, Glama Grade A) exposing 8 read-only tools for 38 Win64/macOS VST3/AU audio plugins, mixing chain recommendations, 5 permanently free plugins ($0), the free Chroma Pocket WebAudio groovebox ($0), optional $5/$15 lifetime suites, and published SHA-256 checksums.
 
 ## Video and Media
 
