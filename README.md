@@ -277,6 +277,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [LiteLLM](https://github.com/BerriAI/litellm) - Unified interface to call 100+ LLM APIs using the OpenAI format with load balancing and spend tracking.
 - [Marvin](https://github.com/prefecthq/marvin) - Lightweight AI engineering toolkit for building natural language interfaces and AI functions.
 - [AgentWallet SDK](https://github.com/up2itnow0822/agentwallet-sdk) - Non-custodial wallet SDK for AI agents with x402 payments, CCTP cross-chain bridging, and SpendingPolicy guardrails.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Coding agents call it by changing the SDK base URL and key, and each install serves an MCP server.
 
 ## Standards and Specifications
 
