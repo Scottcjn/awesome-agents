@@ -162,6 +162,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Taskade MCP](https://github.com/taskade/mcp) - Official hosted MCP server that lets agents read and update projects and tasks, prompt AI agents and run automations in a Taskade workspace, with OAuth sign-in.
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas MCP server that lets AI agents read selected cards, edit notes, and build or arrange visual mind maps and flowcharts.
 - [Cublet](https://github.com/Undertone0809/Cublet) - Open-source (MIT) macOS disk space analyzer and local Rust MCP server for diagnosing APFS storage growth and performing authorized cleanup of rebuildable Xcode, Rust, Go, and package caches.
+- [LumiYing MCP](https://lumiying.com/mcp) - Hosted remote Streamable HTTP MCP server (`https://lumiying.com/api/mcp`, OAuth 2.1 + PKCE) and open-source skill ([GitHub](https://github.com/lumiying/mcp)) that lets AI agents list models, upload references, and generate multi-model AI videos and images under one unified credit balance with automatic refunds on failed jobs.
 
 ## Video and Media
 
