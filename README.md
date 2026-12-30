@@ -113,6 +113,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Nika](https://github.com/nika-open/nika) - Workflow language and runner for AI jobs: one plain-text `.nika.yaml` DAG per job, statically checked for types, secret flows and cost before any token is spent, executed by a single Rust binary.
 - [AION](https://github.com/ztxtech/aion) - Time-series research harness that helps AI agents run experiments and audit forecast evidence.
 
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) multiplayer team chat platform where humans and local coding agents (Claude Code, Codex, OpenCode, Cursor CLI) collaborate in shared rooms with zero token markup ([GitHub](https://github.com/alookai/alook)).
 ## Agent-to-Agent Protocols
 
 *Protocols and standards for agents to discover, communicate with, and delegate tasks to other agents.*
