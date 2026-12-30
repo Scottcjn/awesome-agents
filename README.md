@@ -162,6 +162,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Taskade MCP](https://github.com/taskade/mcp) - Official hosted MCP server that lets agents read and update projects and tasks, prompt AI agents and run automations in a Taskade workspace, with OAuth sign-in.
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas MCP server that lets AI agents read selected cards, edit notes, and build or arrange visual mind maps and flowcharts.
 - [Cublet](https://github.com/Undertone0809/Cublet) - Open-source (MIT) macOS disk space analyzer and local Rust MCP server for diagnosing APFS storage growth and performing authorized cleanup of rebuildable Xcode, Rust, Go, and package caches.
+- [AI K-Stock Data (aikstockdata)](https://aikstockdata.com) - Free, keyless remote MCP server for Korean listed-company data: KOSPI, KOSDAQ and KONEX T+1 closing prices, index closes, DART filings and per-stock daily history.
 
 ## Video and Media
 
