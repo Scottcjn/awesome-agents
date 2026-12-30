@@ -173,6 +173,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/) - Hosted read-only MCP server (3 tools, no account needed) that lets agents query official clearing-rail and PSP status feeds across SIC, SIC Instant, euroSIC, T2, TIPS, FedNow, and major providers.
 - [NetAPI MCP](https://github.com/coderockers/netapi-mcp) - Hosted remote MCP server that gives agents domain data: newly registered names per zone, registrar and DNS provider profiles, Top 1M rank, and whether an IP or domain is on a list of known attackers and malicious sites, with a public endpoint that needs no account.
 - [Nyria](https://github.com/Nyria-LLC/nyria-mcp) - Hosted MCP server (Streamable HTTP, one token per strategy) that lets an agent preview and send trade alerts; a bot places each order in your own broker or exchange account, or on a free paper account.
+- [Agents Can Buy](https://agentscanbuy.com/developers/) - Hosted MCP server that checks whether AI agents can shop on an online store and returns steps to fix what is missing.
 
 ## Video and Media
 
