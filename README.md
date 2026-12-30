@@ -168,6 +168,11 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas MCP server that lets AI agents read selected cards, edit notes, and build or arrange visual mind maps and flowcharts.
 - [Cublet](https://github.com/Undertone0809/Cublet) - Open-source (MIT) macOS disk space analyzer and local Rust MCP server for diagnosing APFS storage growth and performing authorized cleanup of rebuildable Xcode, Rust, Go, and package caches.
 - [AI K-Stock Data (aikstockdata)](https://aikstockdata.com) - Free, keyless remote MCP server for Korean listed-company data: KOSPI, KOSDAQ and KONEX T+1 closing prices, index closes, DART filings and per-stock daily history.
+- [Seonix](https://seonix.ai/mcp) - Hosted MCP server that lets agents audit a website for SEO issues, read its Search Console and GA4 data, research keywords, and score and publish articles, with OAuth sign-in.
+- [WikiVectors](https://wikivectors.com/docs/mcp) - Hosted remote MCP server (Streamable HTTP with OAuth 2.1 + DCR or API key, plus MIT stdio launcher) giving agents hourly-fresh English Wikipedia hybrid search, cited answers, full pages, infobox facts, tables, and a change feed with CC BY-SA 4.0 revision permalinks (1,000 free calls/month, then $1/1,000 prepaid).
+- [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/) - Hosted read-only MCP server (3 tools, no account needed) that lets agents query official clearing-rail and PSP status feeds across SIC, SIC Instant, euroSIC, T2, TIPS, FedNow, and major providers.
+- [NetAPI MCP](https://github.com/coderockers/netapi-mcp) - Hosted remote MCP server that gives agents domain data: newly registered names per zone, registrar and DNS provider profiles, Top 1M rank, and whether an IP or domain is on a list of known attackers and malicious sites, with a public endpoint that needs no account.
+- [Nyria](https://github.com/Nyria-LLC/nyria-mcp) - Hosted MCP server (Streamable HTTP, one token per strategy) that lets an agent preview and send trade alerts; a bot places each order in your own broker or exchange account, or on a free paper account.
 
 ## Video and Media
 
