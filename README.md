@@ -176,6 +176,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Nyria](https://github.com/Nyria-LLC/nyria-mcp) - Hosted MCP server (Streamable HTTP, one token per strategy) that lets an agent preview and send trade alerts; a bot places each order in your own broker or exchange account, or on a free paper account.
 - [Memos MCP](https://memos.day/docs/integrations/mcp/) - Streamable HTTP MCP server exposing 36 tools for AI assistants to search, read, create, and tag personal thoughts, photos, and voice memos.
 - [Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp) - Open-source (MIT) MCP server with 8 read-only tools for browsing a catalog of Windows and macOS audio plugins, five of them free, and getting mixing chain recommendations.
+- [Agents Can Buy](https://agentscanbuy.com/developers/) - Hosted MCP server that checks whether AI agents can shop on an online store and returns steps to fix what is missing.
 
 ## Video and Media
 
