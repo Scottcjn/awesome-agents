@@ -297,6 +297,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [OAuth 2.0](https://oauth.net/2/) - Authorization framework underpinning secure agent-to-service authentication across the ecosystem.
 - [WebSocket Protocol](https://datatracker.ietf.org/doc/html/rfc6455) - Full-duplex communication protocol used by many real-time agent streaming implementations.
 - [Agent Passport System (APS)](https://datatracker.ietf.org/doc/draft-pidlisnyi-aps/) - IETF Internet-Draft specifying verifiable agent identity, faceted authority that can only attenuate across seven constraint dimensions, deterministic action and decision references, and a common envelope for signed action receipts. Defines bindings for MCP tool calls and imported OAuth identity-assertion grants.
+- [Open Legal Intake Protocol](https://github.com/olip-ai/olip) - Defines how an assistant presents a legal inquiry for review and distinguishes a receiving system’s receipt from a lawyer’s response.
 
 ## Edge and Retro Inference
 
