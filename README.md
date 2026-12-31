@@ -135,6 +135,7 @@ AI agents are autonomous software entities that perceive their environment, make
 
 *Servers and connectors that expose business data, SaaS APIs, and external tools to agents through MCP or related interfaces.*
 
+- [Equibles](https://equibles.com/mcp) - Hosted remote MCP server (Streamable HTTP with OAuth 2.1 + DCR or API key) giving AI agents standardized stock financials, full-text SEC filings, earnings call transcripts, 13F holdings, insider trades, options chains, and analyst estimates, with a free tier.
 - [Altworthy](https://altworthy.com/agents) - Hosted MCP server for comparing alternatives to Big Tech apps and checking who owns each product.
 - [CorpusIQ](https://github.com/CorpusIQ/corpusiq-docs) - Open-source MCP server that connects AI agents to business data APIs such as Stripe, GA4, Shopify, QuickBooks, and HubSpot.
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted MCP server that lets agents query connected advertising, web analytics, and CRM data for cross-channel reporting, with OAuth sign-in.
