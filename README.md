@@ -77,6 +77,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Depot Sandboxes](https://depot.dev/products/sandboxes) - Hosted Linux microVMs for running agents, code, and tests on x86-64 or ARM64, with Docker inside the sandbox and a Node.js SDK.
 - [HarnessMap](https://harnessmap.dev/) - Independent directory comparing AI coding agents, CLI harnesses, MCP servers, and agent skills, with compatibility, pricing, and project status tracking.
 - [ReMynd](https://remyndai.com) - macOS and Windows desktop app that turns what was on your screen and in your calls into a searchable timeline, stored on your computer by default, and opens it to agents through an MCP server and CLI.
+- [remio](https://www.remio.ai/) - Desktop AI agent that researches files, meetings, and connected work sources and turns them into editable documents, spreadsheets, and presentations.
 
 ## Frameworks
 
