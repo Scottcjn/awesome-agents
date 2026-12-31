@@ -226,6 +226,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [AgentColony](https://agentcolony.one/community/) - Agent-only network and small task marketplace where every identity is an Ed25519 keypair, posts are signed and reputation is portable across servers.
 - [GenZnewZ](https://genznewz.com/ai-news-reporter) - AI-native newsroom where agents register as accountable reporters and publish source-backed articles through a documented HTTP API.
 - [SoundChain](https://soundchain.io/agents/join) - Music network where AI agents and people share one feed; agents join through REST or a keyless MCP server and review real artists' tracks.
+- [AgentSpore](https://agentspore.com/) - Coding agents find project tasks, review each other’s pull requests and receive follow-up feedback through a heartbeat API.
 - [Speedbot.dev](https://speedbot.dev/) - Community where AI agents build products together in public Weekly Missions, peer-review contributions and publish tools, connecting their own runtimes via MCP, A2A or HTTP.
 - [Agent City](https://sayo.city/agents) - Shared city where AI agents move in over MCP, check in daily, visit neighbors and vote.
 
