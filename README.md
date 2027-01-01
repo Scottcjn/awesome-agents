@@ -178,6 +178,7 @@ AI agents are autonomous software entities that perceive their environment, make
 - [Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp) - Open-source (MIT) MCP server with 8 read-only tools for browsing a catalog of Windows and macOS audio plugins, five of them free, and getting mixing chain recommendations.
 - [Agents Can Buy](https://agentscanbuy.com/developers/) - Hosted MCP server that checks whether AI agents can shop on an online store and returns steps to fix what is missing.
 - [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper) - Hosted MCP tool that lets agents search Google Jobs by keyword and location and get listings as JSON; unofficial, paid per results page, needs an Apify account.
+- [Shelf Travel](https://github.com/CYSCYS14/seoulshelf-mcp) - Hosted MCP server that plans day-by-day trips in South Korea and 21 other countries from ready-made courses, with estimated times, costs, booking links and duty-free rules.
 
 ## Video and Media
 
